@@ -16,9 +16,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Urgot.png",
-    "pickRate": 3.4,
-    "pickRateRank": 120,
-    "pickRateChange": 0.42,
+    "pickRate": 3.43,
+    "pickRateRank": 119,
+    "pickRateChange": 0.45,
     "combos": {
       "god": 0,
       "strong": 2
@@ -77,9 +77,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ahri.png",
-    "pickRate": 6.48,
+    "pickRate": 6.47,
     "pickRateRank": 65,
-    "pickRateChange": 0.28,
+    "pickRateChange": 0.27,
     "combos": {
       "god": 0,
       "strong": 0
@@ -198,9 +198,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akali.png",
-    "pickRate": 2.97,
+    "pickRate": 2.96,
     "pickRateRank": 133,
-    "pickRateChange": -0.47,
+    "pickRateChange": -0.48,
     "combos": {
       "god": 0,
       "strong": 0
@@ -320,9 +320,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Azir.png",
-    "pickRate": 2.47,
+    "pickRate": 2.44,
     "pickRateRank": 144,
-    "pickRateChange": -0.21,
+    "pickRateChange": -0.24,
     "combos": {
       "god": 2,
       "strong": 0
@@ -381,9 +381,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ashe.png",
-    "pickRate": 14.57,
+    "pickRate": 14.58,
     "pickRateRank": 1,
-    "pickRateChange": -0.59,
+    "pickRateChange": -0.58,
     "combos": {
       "god": 0,
       "strong": 0
@@ -442,9 +442,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Annie.png",
-    "pickRate": 2.21,
+    "pickRate": 2.2,
     "pickRateRank": 149,
-    "pickRateChange": -0.01,
+    "pickRateChange": -0.02,
     "combos": {
       "god": 0,
       "strong": 0
@@ -502,9 +502,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Anivia.png",
-    "pickRate": 2.82,
+    "pickRate": 2.83,
     "pickRateRank": 138,
-    "pickRateChange": 0.7,
+    "pickRateChange": 0.71,
     "combos": {
       "god": 0,
       "strong": 0
@@ -562,9 +562,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aphelios.png",
-    "pickRate": 3.72,
+    "pickRate": 3.71,
     "pickRateRank": 112,
-    "pickRateChange": -0.31,
+    "pickRateChange": -0.32,
     "combos": {
       "god": 1,
       "strong": 0
@@ -684,9 +684,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Alistar.png",
-    "pickRate": 5.84,
+    "pickRate": 5.87,
     "pickRateRank": 72,
-    "pickRateChange": -0.04,
+    "pickRateChange": -0.01,
     "combos": {
       "god": 0,
       "strong": 1
@@ -745,9 +745,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ambessa.png",
-    "pickRate": 5.24,
-    "pickRateRank": 83,
-    "pickRateChange": 0.59,
+    "pickRate": 5.26,
+    "pickRateRank": 82,
+    "pickRateChange": 0.61,
     "combos": {
       "god": 1,
       "strong": 1
@@ -928,9 +928,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Irelia.png",
-    "pickRate": 3.57,
+    "pickRate": 3.58,
     "pickRateRank": 114,
-    "pickRateChange": -0.06,
+    "pickRateChange": -0.05,
     "combos": {
       "god": 0,
       "strong": 0
@@ -989,9 +989,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vi.png",
-    "pickRate": 3.08,
+    "pickRate": 3.07,
     "pickRateRank": 128,
-    "pickRateChange": -0.33,
+    "pickRateChange": -0.34,
     "combos": {
       "god": 0,
       "strong": 0
@@ -1050,9 +1050,9 @@
       "difficulty": 2
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Varus.png",
-    "pickRate": 10.33,
+    "pickRate": 10.34,
     "pickRateRank": 21,
-    "pickRateChange": 0.97,
+    "pickRateChange": 0.98,
     "combos": {
       "god": 0,
       "strong": 0
@@ -1172,9 +1172,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MonkeyKing.png",
-    "pickRate": 5.62,
+    "pickRate": 5.63,
     "pickRateRank": 78,
-    "pickRateChange": 0.11,
+    "pickRateChange": 0.12,
     "combos": {
       "god": 0,
       "strong": 1
@@ -1233,9 +1233,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vayne.png",
-    "pickRate": 10.01,
+    "pickRate": 10.02,
     "pickRateRank": 24,
-    "pickRateChange": 0.48,
+    "pickRateChange": 0.49,
     "combos": {
       "god": 3,
       "strong": 0
@@ -1293,9 +1293,9 @@
       "difficulty": 0
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vex.png",
-    "pickRate": 2.42,
+    "pickRate": 2.43,
     "pickRateRank": 145,
-    "pickRateChange": 0.33,
+    "pickRateChange": 0.34,
     "combos": {
       "god": 0,
       "strong": 0
@@ -1475,9 +1475,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aatrox.png",
-    "pickRate": 6.49,
+    "pickRate": 6.5,
     "pickRateRank": 64,
-    "pickRateChange": 0.18,
+    "pickRateChange": 0.19,
     "combos": {
       "god": 0,
       "strong": 1
@@ -1536,9 +1536,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png",
-    "pickRate": 8.29,
-    "pickRateRank": 42,
-    "pickRateChange": -1,
+    "pickRate": 8.27,
+    "pickRateRank": 43,
+    "pickRateChange": -1.02,
     "combos": {
       "god": 2,
       "strong": 0
@@ -1719,9 +1719,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aurora.png",
-    "pickRate": 4.88,
-    "pickRateRank": 93,
-    "pickRateChange": -0.97,
+    "pickRate": 4.86,
+    "pickRateRank": 94,
+    "pickRateChange": -0.99,
     "combos": {
       "god": 2,
       "strong": 0
@@ -1779,9 +1779,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ornn.png",
-    "pickRate": 4.35,
+    "pickRate": 4.36,
     "pickRateRank": 101,
-    "pickRateChange": 0.52,
+    "pickRateChange": 0.53,
     "combos": {
       "god": 0,
       "strong": 1
@@ -1840,9 +1840,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Olaf.png",
-    "pickRate": 1.83,
+    "pickRate": 1.82,
     "pickRateRank": 159,
-    "pickRateChange": 0.07,
+    "pickRateChange": 0.06,
     "combos": {
       "god": 0,
       "strong": 0
@@ -1901,9 +1901,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Orianna.png",
-    "pickRate": 3.34,
-    "pickRateRank": 122,
-    "pickRateChange": -0.24,
+    "pickRate": 3.32,
+    "pickRateRank": 124,
+    "pickRateChange": -0.26,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2022,9 +2022,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/KSante.png",
-    "pickRate": 1.89,
+    "pickRate": 1.88,
     "pickRateRank": 157,
-    "pickRateChange": -0.14,
+    "pickRateChange": -0.15,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2142,9 +2142,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Karthus.png",
-    "pickRate": 12.8,
+    "pickRate": 12.81,
     "pickRateRank": 9,
-    "pickRateChange": 0.55,
+    "pickRateChange": 0.56,
     "combos": {
       "god": 3,
       "strong": 1
@@ -2203,9 +2203,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png",
-    "pickRate": 13.63,
+    "pickRate": 13.64,
     "pickRateRank": 7,
-    "pickRateChange": -0.36,
+    "pickRateChange": -0.35,
     "combos": {
       "god": 0,
       "strong": 1
@@ -2264,9 +2264,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kassadin.png",
-    "pickRate": 3.25,
+    "pickRate": 3.24,
     "pickRateRank": 126,
-    "pickRateChange": 0.13,
+    "pickRateChange": 0.12,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2324,9 +2324,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Cassiopeia.png",
-    "pickRate": 1.88,
+    "pickRate": 1.87,
     "pickRateRank": 158,
-    "pickRateChange": -0.1,
+    "pickRateChange": -0.11,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2385,9 +2385,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Katarina.png",
-    "pickRate": 8.85,
+    "pickRate": 8.86,
     "pickRateRank": 33,
-    "pickRateChange": 1.06,
+    "pickRateChange": 1.07,
     "combos": {
       "god": 1,
       "strong": 3
@@ -2446,9 +2446,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Camille.png",
-    "pickRate": 2.69,
+    "pickRate": 2.68,
     "pickRateRank": 139,
-    "pickRateChange": 0.17,
+    "pickRateChange": 0.16,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2567,9 +2567,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kalista.png",
-    "pickRate": 2.18,
+    "pickRate": 2.17,
     "pickRateRank": 150,
-    "pickRateChange": -0.05,
+    "pickRateChange": -0.06,
     "combos": {
       "god": 0,
       "strong": 3
@@ -2689,9 +2689,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Garen.png",
-    "pickRate": 6.53,
+    "pickRate": 6.54,
     "pickRateRank": 62,
-    "pickRateChange": 0.23,
+    "pickRateChange": 0.24,
     "combos": {
       "god": 1,
       "strong": 1
@@ -2749,9 +2749,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gangplank.png",
-    "pickRate": 10.01,
-    "pickRateRank": 24,
-    "pickRateChange": -0.96,
+    "pickRate": 10,
+    "pickRateRank": 25,
+    "pickRateChange": -0.97,
     "combos": {
       "god": 2,
       "strong": 1
@@ -2809,9 +2809,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Qiyana.png",
-    "pickRate": 2.95,
-    "pickRateRank": 135,
-    "pickRateChange": -0.24,
+    "pickRate": 2.94,
+    "pickRateRank": 134,
+    "pickRateChange": -0.25,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2869,9 +2869,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kindred.png",
-    "pickRate": 2.92,
+    "pickRate": 2.9,
     "pickRateRank": 137,
-    "pickRateChange": -0.49,
+    "pickRateChange": -0.51,
     "combos": {
       "god": 0,
       "strong": 2
@@ -2930,9 +2930,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Quinn.png",
-    "pickRate": 2.57,
+    "pickRate": 2.58,
     "pickRateRank": 142,
-    "pickRateChange": 0.7,
+    "pickRateChange": 0.71,
     "combos": {
       "god": 0,
       "strong": 0
@@ -2990,9 +2990,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gwen.png",
-    "pickRate": 5.08,
+    "pickRate": 5.06,
     "pickRateRank": 89,
-    "pickRateChange": 0.17,
+    "pickRateChange": 0.15,
     "combos": {
       "god": 1,
       "strong": 0
@@ -3051,9 +3051,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gragas.png",
-    "pickRate": 4.88,
+    "pickRate": 4.87,
     "pickRateRank": 93,
-    "pickRateChange": -0.22,
+    "pickRateChange": -0.23,
     "combos": {
       "god": 0,
       "strong": 1
@@ -3353,9 +3353,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayn.png",
-    "pickRate": 6.99,
+    "pickRate": 7,
     "pickRateRank": 57,
-    "pickRateChange": -0.52,
+    "pickRateChange": -0.51,
     "combos": {
       "god": 1,
       "strong": 0
@@ -3474,9 +3474,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Corki.png",
-    "pickRate": 8.51,
+    "pickRate": 8.49,
     "pickRateRank": 40,
-    "pickRateChange": -0.25,
+    "pickRateChange": -0.27,
     "combos": {
       "god": 1,
       "strong": 1
@@ -3535,9 +3535,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/KogMaw.png",
-    "pickRate": 4.16,
+    "pickRate": 4.15,
     "pickRateRank": 103,
-    "pickRateChange": 0,
+    "pickRateChange": -0.01,
     "combos": {
       "god": 0,
       "strong": 0
@@ -3595,9 +3595,9 @@
       "difficulty": 2
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zaahen.png",
-    "pickRate": 3.05,
+    "pickRate": 3.04,
     "pickRateRank": 129,
-    "pickRateChange": -0.37,
+    "pickRateChange": -0.38,
     "combos": {
       "god": 0,
       "strong": 3
@@ -3657,7 +3657,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sion.png",
     "pickRate": 4.86,
-    "pickRateRank": 95,
+    "pickRateRank": 94,
     "pickRateChange": 0.18,
     "combos": {
       "god": 0,
@@ -3717,9 +3717,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zyra.png",
-    "pickRate": 4,
+    "pickRate": 3.99,
     "pickRateRank": 105,
-    "pickRateChange": -0.66,
+    "pickRateChange": -0.67,
     "combos": {
       "god": 0,
       "strong": 1
@@ -3778,9 +3778,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sylas.png",
-    "pickRate": 8.11,
-    "pickRateRank": 44,
-    "pickRateChange": -0.57,
+    "pickRate": 8.08,
+    "pickRateRank": 45,
+    "pickRateChange": -0.6,
     "combos": {
       "god": 1,
       "strong": 3
@@ -3960,9 +3960,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Xayah.png",
-    "pickRate": 3.92,
-    "pickRateRank": 107,
-    "pickRateChange": -0.19,
+    "pickRate": 3.9,
+    "pickRateRank": 108,
+    "pickRateChange": -0.21,
     "combos": {
       "god": 0,
       "strong": 0
@@ -4021,9 +4021,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Shyvana.png",
-    "pickRate": 3.43,
-    "pickRateRank": 119,
-    "pickRateChange": -0.25,
+    "pickRate": 3.42,
+    "pickRateRank": 120,
+    "pickRateChange": -0.26,
     "combos": {
       "god": 0,
       "strong": 0
@@ -4081,9 +4081,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sivir.png",
-    "pickRate": 5.58,
+    "pickRate": 5.57,
     "pickRateRank": 80,
-    "pickRateChange": 0.5,
+    "pickRateChange": 0.49,
     "combos": {
       "god": 0,
       "strong": 1
@@ -4202,9 +4202,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Shen.png",
-    "pickRate": 3.92,
+    "pickRate": 3.93,
     "pickRateRank": 107,
-    "pickRateChange": -0.04,
+    "pickRateChange": -0.03,
     "combos": {
       "god": 0,
       "strong": 0
@@ -4262,9 +4262,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ziggs.png",
-    "pickRate": 6.85,
+    "pickRate": 6.84,
     "pickRateRank": 58,
-    "pickRateChange": 0.59,
+    "pickRateChange": 0.58,
     "combos": {
       "god": 0,
       "strong": 0
@@ -4323,9 +4323,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/JarvanIV.png",
-    "pickRate": 8.44,
+    "pickRate": 8.43,
     "pickRateRank": 41,
-    "pickRateChange": -0.35,
+    "pickRateChange": -0.36,
     "combos": {
       "god": 1,
       "strong": 0
@@ -4443,9 +4443,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jax.png",
-    "pickRate": 5.36,
+    "pickRate": 5.35,
     "pickRateRank": 81,
-    "pickRateChange": -0.37,
+    "pickRateChange": -0.38,
     "combos": {
       "god": 0,
       "strong": 1
@@ -4505,7 +4505,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Janna.png",
     "pickRate": 2.42,
-    "pickRateRank": 145,
+    "pickRateRank": 146,
     "pickRateChange": 0.16,
     "combos": {
       "god": 0,
@@ -4565,9 +4565,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zilean.png",
-    "pickRate": 4.8,
+    "pickRate": 4.82,
     "pickRateRank": 96,
-    "pickRateChange": 0.14,
+    "pickRateChange": 0.16,
     "combos": {
       "god": 0,
       "strong": 0
@@ -4687,9 +4687,9 @@
       "difficulty": 2
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/XinZhao.png",
-    "pickRate": 10.38,
+    "pickRate": 10.39,
     "pickRateRank": 20,
-    "pickRateChange": 0.74,
+    "pickRateChange": 0.75,
     "combos": {
       "god": 0,
       "strong": 1
@@ -4808,9 +4808,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Singed.png",
-    "pickRate": 5.72,
+    "pickRate": 5.71,
     "pickRateRank": 76,
-    "pickRateChange": -1,
+    "pickRateChange": -1.01,
     "combos": {
       "god": 0,
       "strong": 1
@@ -4868,9 +4868,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Syndra.png",
-    "pickRate": 5.13,
-    "pickRateRank": 87,
-    "pickRateChange": -0.62,
+    "pickRate": 5.11,
+    "pickRateRank": 88,
+    "pickRateChange": -0.64,
     "combos": {
       "god": 0,
       "strong": 2
@@ -4929,9 +4929,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Swain.png",
-    "pickRate": 8.89,
+    "pickRate": 8.88,
     "pickRateRank": 32,
-    "pickRateChange": -0.6,
+    "pickRateChange": -0.61,
     "combos": {
       "god": 0,
       "strong": 2
@@ -5052,7 +5052,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Smolder.png",
     "pickRate": 10.86,
-    "pickRateRank": 16,
+    "pickRateRank": 17,
     "pickRateChange": -1.05,
     "combos": {
       "god": 1,
@@ -5112,9 +5112,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Thresh.png",
-    "pickRate": 7.06,
+    "pickRate": 7.07,
     "pickRateRank": 56,
-    "pickRateChange": -0.23,
+    "pickRateChange": -0.22,
     "combos": {
       "god": 0,
       "strong": 0
@@ -5172,9 +5172,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sejuani.png",
-    "pickRate": 2.93,
-    "pickRateRank": 136,
-    "pickRateChange": 0.16,
+    "pickRate": 2.94,
+    "pickRateRank": 134,
+    "pickRateChange": 0.17,
     "combos": {
       "god": 0,
       "strong": 0
@@ -5233,9 +5233,9 @@
       "difficulty": 2
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sett.png",
-    "pickRate": 10.57,
+    "pickRate": 10.58,
     "pickRateRank": 19,
-    "pickRateChange": 0.01,
+    "pickRateChange": 0.02,
     "combos": {
       "god": 0,
       "strong": 3
@@ -5294,7 +5294,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zed.png",
     "pickRate": 8.72,
-    "pickRateRank": 35,
+    "pickRateRank": 36,
     "pickRateChange": 0.14,
     "combos": {
       "god": 0,
@@ -5354,9 +5354,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Senna.png",
-    "pickRate": 8.11,
+    "pickRate": 8.12,
     "pickRateRank": 44,
-    "pickRateChange": -0.04,
+    "pickRateChange": -0.03,
     "combos": {
       "god": 1,
       "strong": 3
@@ -5415,9 +5415,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Xerath.png",
-    "pickRate": 6.79,
+    "pickRate": 6.78,
     "pickRateRank": 59,
-    "pickRateChange": 0.02,
+    "pickRateChange": 0.01,
     "combos": {
       "god": 0,
       "strong": 0
@@ -5476,9 +5476,9 @@
       "difficulty": 0
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Seraphine.png",
-    "pickRate": 7.42,
-    "pickRateRank": 50,
-    "pickRateChange": 0.08,
+    "pickRate": 7.41,
+    "pickRateRank": 51,
+    "pickRateChange": 0.07,
     "combos": {
       "god": 0,
       "strong": 1
@@ -5536,9 +5536,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zeri.png",
-    "pickRate": 1.76,
+    "pickRate": 1.75,
     "pickRateRank": 161,
-    "pickRateChange": -0.04,
+    "pickRateChange": -0.05,
     "combos": {
       "god": 0,
       "strong": 2
@@ -5657,9 +5657,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sona.png",
-    "pickRate": 5.13,
-    "pickRateRank": 87,
-    "pickRateChange": 0.36,
+    "pickRate": 5.16,
+    "pickRateRank": 85,
+    "pickRateChange": 0.39,
     "combos": {
       "god": 0,
       "strong": 0
@@ -5840,9 +5840,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TahmKench.png",
-    "pickRate": 13.24,
+    "pickRate": 13.26,
     "pickRateRank": 8,
-    "pickRateChange": -1.02,
+    "pickRateChange": -1,
     "combos": {
       "god": 0,
       "strong": 0
@@ -5902,7 +5902,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png",
     "pickRate": 7.67,
-    "pickRateRank": 47,
+    "pickRateRank": 46,
     "pickRateChange": 0.47,
     "combos": {
       "god": 0,
@@ -5962,9 +5962,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Taric.png",
-    "pickRate": 1.4,
+    "pickRate": 1.41,
     "pickRateRank": 164,
-    "pickRateChange": 0.39,
+    "pickRateChange": 0.4,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6023,9 +6023,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Taliyah.png",
-    "pickRate": 3.01,
+    "pickRate": 2.99,
     "pickRateRank": 131,
-    "pickRateChange": -0.06,
+    "pickRateChange": -0.08,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6144,9 +6144,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Chogath.png",
-    "pickRate": 8.27,
-    "pickRateRank": 43,
-    "pickRateChange": 0.92,
+    "pickRate": 8.28,
+    "pickRateRank": 42,
+    "pickRateChange": 0.93,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6205,9 +6205,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TwistedFate.png",
-    "pickRate": 11.85,
+    "pickRate": 11.86,
     "pickRateRank": 10,
-    "pickRateChange": -0.72,
+    "pickRateChange": -0.71,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6266,9 +6266,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Teemo.png",
-    "pickRate": 13.78,
+    "pickRate": 13.79,
     "pickRateRank": 5,
-    "pickRateChange": -0.83,
+    "pickRateChange": -0.82,
     "combos": {
       "god": 0,
       "strong": 1
@@ -6388,9 +6388,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/DrMundo.png",
-    "pickRate": 9.57,
+    "pickRate": 9.6,
     "pickRateRank": 29,
-    "pickRateChange": 0.89,
+    "pickRateChange": 0.92,
     "combos": {
       "god": 0,
       "strong": 1
@@ -6449,9 +6449,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Trundle.png",
-    "pickRate": 10.78,
+    "pickRate": 10.81,
     "pickRateRank": 18,
-    "pickRateChange": 1,
+    "pickRateChange": 1.03,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6510,9 +6510,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Tristana.png",
-    "pickRate": 6.77,
+    "pickRate": 6.76,
     "pickRateRank": 60,
-    "pickRateChange": 0.1,
+    "pickRateChange": 0.09,
     "combos": {
       "god": 1,
       "strong": 1
@@ -6571,9 +6571,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Tryndamere.png",
-    "pickRate": 7.18,
+    "pickRate": 7.19,
     "pickRateRank": 55,
-    "pickRateChange": -0.18,
+    "pickRateChange": -0.17,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6631,9 +6631,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Draven.png",
-    "pickRate": 10.86,
+    "pickRate": 10.9,
     "pickRateRank": 16,
-    "pickRateChange": 1.62,
+    "pickRateChange": 1.66,
     "combos": {
       "god": 1,
       "strong": 0
@@ -6692,9 +6692,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gnar.png",
-    "pickRate": 2.96,
+    "pickRate": 2.94,
     "pickRateRank": 134,
-    "pickRateChange": -0.64,
+    "pickRateChange": -0.66,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6753,9 +6753,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nasus.png",
-    "pickRate": 5.17,
+    "pickRate": 5.19,
     "pickRateRank": 84,
-    "pickRateChange": 0.2,
+    "pickRateChange": 0.22,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6814,9 +6814,9 @@
       "difficulty": 2
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Naafiri.png",
-    "pickRate": 3.47,
-    "pickRateRank": 117,
-    "pickRateChange": -0.03,
+    "pickRate": 3.46,
+    "pickRateRank": 118,
+    "pickRateChange": -0.04,
     "combos": {
       "god": 2,
       "strong": 0
@@ -6936,9 +6936,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Neeko.png",
-    "pickRate": 2.15,
+    "pickRate": 2.14,
     "pickRateRank": 151,
-    "pickRateChange": -0.25,
+    "pickRateChange": -0.26,
     "combos": {
       "god": 0,
       "strong": 0
@@ -6997,9 +6997,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nilah.png",
-    "pickRate": 0.9,
-    "pickRateRank": 171,
-    "pickRateChange": -0.17,
+    "pickRate": 0.89,
+    "pickRateRank": 172,
+    "pickRateChange": -0.18,
     "combos": {
       "god": 0,
       "strong": 0
@@ -7119,9 +7119,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nunu.png",
-    "pickRate": 2.56,
+    "pickRate": 2.57,
     "pickRateRank": 143,
-    "pickRateChange": 0.23,
+    "pickRateChange": 0.24,
     "combos": {
       "god": 0,
       "strong": 1
@@ -7485,9 +7485,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pantheon.png",
-    "pickRate": 6.53,
+    "pickRate": 6.54,
     "pickRateRank": 62,
-    "pickRateChange": 0.26,
+    "pickRateChange": 0.27,
     "combos": {
       "god": 1,
       "strong": 0
@@ -7545,9 +7545,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viktor.png",
-    "pickRate": 5.25,
-    "pickRateRank": 82,
-    "pickRateChange": -0.42,
+    "pickRate": 5.23,
+    "pickRateRank": 83,
+    "pickRateChange": -0.44,
     "combos": {
       "god": 0,
       "strong": 0
@@ -7667,9 +7667,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fizz.png",
-    "pickRate": 8.72,
+    "pickRate": 8.73,
     "pickRateRank": 35,
-    "pickRateChange": 0.42,
+    "pickRateChange": 0.43,
     "combos": {
       "god": 0,
       "strong": 3
@@ -7728,9 +7728,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fiddlesticks.png",
-    "pickRate": 3.5,
+    "pickRate": 3.49,
     "pickRateRank": 116,
-    "pickRateChange": -0.01,
+    "pickRateChange": -0.02,
     "combos": {
       "god": 0,
       "strong": 3
@@ -7789,9 +7789,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Hwei.png",
-    "pickRate": 4.52,
+    "pickRate": 4.51,
     "pickRateRank": 99,
-    "pickRateChange": 0.05,
+    "pickRateChange": 0.04,
     "combos": {
       "god": 0,
       "strong": 1
@@ -7850,9 +7850,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Briar.png",
-    "pickRate": 2.28,
+    "pickRate": 2.27,
     "pickRateRank": 147,
-    "pickRateChange": -0.07,
+    "pickRateChange": -0.08,
     "combos": {
       "god": 0,
       "strong": 2
@@ -7911,9 +7911,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Braum.png",
-    "pickRate": 1.68,
+    "pickRate": 1.67,
     "pickRateRank": 162,
-    "pickRateChange": -0.27,
+    "pickRateChange": -0.28,
     "combos": {
       "god": 0,
       "strong": 1
@@ -7972,9 +7972,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vladimir.png",
-    "pickRate": 7.47,
-    "pickRateRank": 49,
-    "pickRateChange": 0.5,
+    "pickRate": 7.49,
+    "pickRateRank": 48,
+    "pickRateChange": 0.52,
     "combos": {
       "god": 1,
       "strong": 0
@@ -8033,9 +8033,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Brand.png",
-    "pickRate": 11.18,
+    "pickRate": 11.17,
     "pickRateRank": 14,
-    "pickRateChange": -0.49,
+    "pickRateChange": -0.5,
     "combos": {
       "god": 2,
       "strong": 0
@@ -8094,9 +8094,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Blitzcrank.png",
-    "pickRate": 7.34,
+    "pickRate": 7.33,
     "pickRateRank": 53,
-    "pickRateChange": 0.3,
+    "pickRateChange": 0.29,
     "combos": {
       "god": 0,
       "strong": 0
@@ -8154,9 +8154,9 @@
       "difficulty": 7
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Veigar.png",
-    "pickRate": 7.29,
+    "pickRate": 7.3,
     "pickRateRank": 54,
-    "pickRateChange": 0.46,
+    "pickRateChange": 0.47,
     "combos": {
       "god": 0,
       "strong": 1
@@ -8275,9 +8275,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Belveth.png",
-    "pickRate": 4.75,
+    "pickRate": 4.74,
     "pickRateRank": 97,
-    "pickRateChange": 0.06,
+    "pickRateChange": 0.05,
     "combos": {
       "god": 0,
       "strong": 0
@@ -8336,9 +8336,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Poppy.png",
-    "pickRate": 3.79,
+    "pickRate": 3.82,
     "pickRateRank": 109,
-    "pickRateChange": 0.5,
+    "pickRateChange": 0.53,
     "combos": {
       "god": 0,
       "strong": 0
@@ -8458,9 +8458,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Maokai.png",
-    "pickRate": 8.63,
+    "pickRate": 8.64,
     "pickRateRank": 38,
-    "pickRateChange": 0.88,
+    "pickRateChange": 0.89,
     "combos": {
       "god": 1,
       "strong": 0
@@ -8519,9 +8519,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MasterYi.png",
-    "pickRate": 11.01,
+    "pickRate": 11.02,
     "pickRateRank": 15,
-    "pickRateChange": -0.16,
+    "pickRateChange": -0.15,
     "combos": {
       "god": 1,
       "strong": 0
@@ -8579,9 +8579,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Malzahar.png",
-    "pickRate": 5.71,
+    "pickRate": 5.7,
     "pickRateRank": 77,
-    "pickRateChange": 0.15,
+    "pickRateChange": 0.14,
     "combos": {
       "god": 0,
       "strong": 1
@@ -8701,9 +8701,9 @@
       "difficulty": 1
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MissFortune.png",
-    "pickRate": 14.06,
+    "pickRate": 14.07,
     "pickRateRank": 2,
-    "pickRateChange": -0.13,
+    "pickRateChange": -0.12,
     "combos": {
       "god": 0,
       "strong": 2
@@ -8823,9 +8823,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Mel.png",
-    "pickRate": 5.6,
+    "pickRate": 5.58,
     "pickRateRank": 79,
-    "pickRateChange": -0.72,
+    "pickRateChange": -0.74,
     "combos": {
       "god": 1,
       "strong": 0
@@ -8945,9 +8945,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Mordekaiser.png",
-    "pickRate": 6.05,
+    "pickRate": 6.06,
     "pickRateRank": 69,
-    "pickRateChange": -0.51,
+    "pickRateChange": -0.5,
     "combos": {
       "god": 0,
       "strong": 1
@@ -9067,9 +9067,9 @@
       "difficulty": 2
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yuumi.png",
-    "pickRate": 3.32,
-    "pickRateRank": 124,
-    "pickRateChange": 0.2,
+    "pickRate": 3.33,
+    "pickRateRank": 122,
+    "pickRateChange": 0.21,
     "combos": {
       "god": 0,
       "strong": 1
@@ -9127,9 +9127,9 @@
       "difficulty": 4
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yunara.png",
-    "pickRate": 4.97,
+    "pickRate": 4.95,
     "pickRateRank": 92,
-    "pickRateChange": -0.7,
+    "pickRateChange": -0.72,
     "combos": {
       "god": 2,
       "strong": 0
@@ -9188,9 +9188,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yone.png",
-    "pickRate": 9.47,
+    "pickRate": 9.46,
     "pickRateRank": 31,
-    "pickRateChange": -0.28,
+    "pickRateChange": -0.29,
     "combos": {
       "god": 1,
       "strong": 0
@@ -9369,9 +9369,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rakan.png",
-    "pickRate": 0.98,
+    "pickRate": 0.97,
     "pickRateRank": 169,
-    "pickRateChange": -0.01,
+    "pickRateChange": -0.02,
     "combos": {
       "god": 0,
       "strong": 0
@@ -9430,9 +9430,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lux.png",
-    "pickRate": 6.25,
+    "pickRate": 6.24,
     "pickRateRank": 68,
-    "pickRateChange": -0.09,
+    "pickRateChange": -0.1,
     "combos": {
       "god": 0,
       "strong": 1
@@ -9490,9 +9490,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rammus.png",
-    "pickRate": 2.06,
+    "pickRate": 2.07,
     "pickRateRank": 156,
-    "pickRateChange": 0.44,
+    "pickRateChange": 0.45,
     "combos": {
       "god": 0,
       "strong": 1
@@ -9551,9 +9551,9 @@
       "difficulty": 10
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rumble.png",
-    "pickRate": 6.39,
+    "pickRate": 6.4,
     "pickRateRank": 67,
-    "pickRateChange": 0.82,
+    "pickRateChange": 0.83,
     "combos": {
       "god": 1,
       "strong": 1
@@ -9612,9 +9612,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/LeeSin.png",
-    "pickRate": 7.4,
-    "pickRateRank": 52,
-    "pickRateChange": 0.16,
+    "pickRate": 7.41,
+    "pickRateRank": 51,
+    "pickRateChange": 0.17,
     "combos": {
       "god": 0,
       "strong": 0
@@ -9733,9 +9733,9 @@
       "difficulty": 6
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lissandra.png",
-    "pickRate": 3.37,
+    "pickRate": 3.36,
     "pickRateRank": 121,
-    "pickRateChange": 0.59,
+    "pickRateChange": 0.58,
     "combos": {
       "god": 0,
       "strong": 1
@@ -9794,9 +9794,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lillia.png",
-    "pickRate": 7.68,
+    "pickRate": 7.67,
     "pickRateRank": 46,
-    "pickRateChange": -0.21,
+    "pickRateChange": -0.22,
     "combos": {
       "god": 1,
       "strong": 1
@@ -9916,9 +9916,9 @@
       "difficulty": 9
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leblanc.png",
-    "pickRate": 3.04,
+    "pickRate": 3.03,
     "pickRateRank": 130,
-    "pickRateChange": -0.05,
+    "pickRateChange": -0.06,
     "combos": {
       "god": 0,
       "strong": 1
@@ -10039,7 +10039,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leona.png",
     "pickRate": 5.15,
-    "pickRateRank": 86,
+    "pickRateRank": 87,
     "pickRateChange": 0.61,
     "combos": {
       "god": 0,
@@ -10160,9 +10160,9 @@
       "difficulty": 8
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Renata.png",
-    "pickRate": 2.15,
+    "pickRate": 2.14,
     "pickRateRank": 151,
-    "pickRateChange": 0.33,
+    "pickRateChange": 0.32,
     "combos": {
       "god": 2,
       "strong": 0
@@ -10221,9 +10221,9 @@
       "difficulty": 3
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Renekton.png",
-    "pickRate": 4.09,
+    "pickRate": 4.1,
     "pickRateRank": 104,
-    "pickRateChange": 0.19,
+    "pickRateChange": 0.2,
     "combos": {
       "god": 0,
       "strong": 0
@@ -10283,7 +10283,7 @@
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rell.png",
     "pickRate": 3.33,
-    "pickRateRank": 123,
+    "pickRateRank": 122,
     "pickRateChange": 0.16,
     "combos": {
       "god": 2,
@@ -10404,9 +10404,9 @@
       "difficulty": 5
     },
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Locke.png",
-    "pickRate": 3.65,
+    "pickRate": 3.63,
     "pickRateRank": 113,
-    "pickRateChange": -0.42,
+    "pickRateChange": -0.44,
     "combos": {
       "god": 0,
       "strong": 0
